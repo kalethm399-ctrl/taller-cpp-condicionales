@@ -1,0 +1,1 @@
+Este ejercicio es sobre el medidor de temperatura , con Fahrenheit, Kelvin y Rankine.
